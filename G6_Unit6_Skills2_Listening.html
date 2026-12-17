@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex,nofollow,noarchive"><!-- dt-brand: © D&T Academy (Nam Ban – Lâm Hà – Lâm Đồng). Tài liệu nội bộ dành cho học viên. Không sao chép, phát tán. -->
 
 <meta charset="utf-8">
-<meta name="dt-version" content="20261216">
+<meta name="dt-version" content="20261217">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luyện nghe – Skills 2 – Listening: Preparing for Tet (Lớp 6)</title>
 <style>
@@ -340,7 +340,7 @@ nav#tabs button.dn.on{background:var(--g);color:#fff}
 <script>
 /* D&T: khoá từng bài + Nghe đục lỗ + tự cập nhật (Lớp 6) */
 (function(){
- var VER="20261216", VERFILE="ver_G6_Unit6_Skills2_Listening.txt", WEB="Nghe Unit 6 – Skills 2", PKEY="dt6_lock_u6_sk2", CL=[["s0", "[Dear] Tom,"], ["s1", "Tet [is coming] and I'm [very happy]."], ["s2", "We do [a lot of things] [before] Tet."], ["s3", "We [throw] some [old things] [away]."], ["s4", "We [clean and decorate] our [homes]."], ["s5", "My mother [goes shopping] and buys [food], [red envelopes] and [peach flowers]."], ["s6", "She also buys [new clothes] for us."], ["s7", "My father [makes banh chung] and [cooks] them on an [open fire]."], ["s8", "He says that I [should make some wishes] at Tet, and I [shouldn't break anything]."], ["s9", "It [brings bad luck]."], ["s10", "[Yours], Nguyen."]];
+ var VER="20261217", VERFILE="ver_G6_Unit6_Skills2_Listening.txt", WEB="Nghe Unit 6 – Skills 2", PKEY="dt6_lock_u6_sk2", CL=[["s0", "[Dear] Tom,"], ["s1", "Tet [is coming] and I'm [very happy]."], ["s2", "We do [a lot of things] [before] Tet."], ["s3", "We [throw] some [old things] [away]."], ["s4", "We [clean and decorate] our [homes]."], ["s5", "My mother [goes shopping] and buys [food], [red envelopes] and [peach flowers]."], ["s6", "She also buys [new clothes] for us."], ["s7", "My father [makes banh chung] and [cooks] them on an [open fire]."], ["s8", "He says that I [should make some wishes] at Tet, and I [shouldn't break anything]."], ["s9", "It [brings bad luck]."], ["s10", "[Yours], Nguyen."]];
  var L=window.DTL;if(!L)return;
  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
  function gs(k){try{return localStorage.getItem(k)}catch(e){return null}} function ss(k,v){try{localStorage.setItem(k,v)}catch(e){}}
@@ -443,13 +443,13 @@ nav#tabs button.dn.on{background:var(--g);color:#fff}
  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
  function gs(k){try{return localStorage.getItem(k)}catch(e){return null}}function ss(k,v){try{localStorage.setItem(k,v)}catch(e){}}
  // ---- tốc độ: 🐢 chậm (giọng luyện), 🎧 chuẩn (≈ băng sách), ⚡ nhanh ----
- var SP={slow:1,std:1.12,fast:1.25},cur=gs('dt6_speed')||'std';if(!SP[cur])cur='std';
+ var SP={std:1,fast:1.15},cur=gs('dt6_speed')||'std';if(!SP[cur])cur='std';
  var D=Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype,'playbackRate'),base=1;
  Object.defineProperty(PL,'playbackRate',{configurable:true,get:function(){return base},set:function(v){base=v;D.set.call(PL,Math.min(4,v*SP[cur]))}});
  var bar=document.createElement('div');bar.id='dtSpeed';bar.innerHTML='<span>Tốc độ nghe:</span>';
- [['slow','🐢 Chậm'],['std','🎧 Chuẩn'],['fast','⚡ Nhanh']].forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x[1];b.setAttribute('data-sp',x[0]);if(x[0]===cur)b.classList.add('on');
+ [['std','🎧 Chuẩn'],['fast','⚡ Nhanh']].forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x[1];b.setAttribute('data-sp',x[0]);if(x[0]===cur)b.classList.add('on');
   b.onclick=function(){cur=x[0];ss('dt6_speed',cur);$$('button',bar).forEach(function(y){y.classList.toggle('on',y===b)});D.set.call(PL,Math.min(4,base*SP[cur]))};bar.appendChild(b)});
- var hint=document.createElement('span');hint.textContent='· Chuẩn = tốc độ băng trong lớp';bar.appendChild(hint);
+ var hint=document.createElement('span');hint.textContent='· Chuẩn = tốc độ thật của băng · Nhanh = luyện tai nghe nhanh hơn đề';bar.appendChild(hint);
  var ln=document.getElementById('dtLockLine');(ln||$('#tabs')).parentNode.insertBefore(bar,(ln||$('#tabs')).nextSibling);
  function onTab(){var t=$('#tabs button.on');bar.hidden=!!(t&&/t6|t4/.test(t.getAttribute('data-tab')))}
  $$('#tabs button').forEach(function(b){b.addEventListener('click',function(){setTimeout(onTab,0)})});new MutationObserver(onTab).observe($('#tabs'),{subtree:true,attributes:true,attributeFilter:['class']});onTab();
